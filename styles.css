@@ -1,0 +1,8 @@
+body{margin:0;font-family:Arial;background:#0f172a;color:#fff}
+.container{display:grid;grid-template-columns:200px 1fr;height:100vh}
+.sidebar{background:#1e293b;padding:20px}
+.content{padding:20px}
+.card{background:#1e293b;margin-bottom:20px;padding:15px;border-radius:10px}
+button{background:#38bdf8;border:none;padding:8px;cursor:pointer}
+input{margin:5px;padding:5px}
+canvas{background:#fff;border-radius:10px}

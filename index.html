@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Completo</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+<div class="sidebar">
+<h2>Dashboard</h2>
+</div>
+
+<div class="content">
+
+<div class="card">
+<h3>Gráfico Lenguajes</h3>
+<input id="v1"><input id="v2"><input id="v3"><input id="v4"><input id="v5">
+<button onclick="grafico1()">Generar</button>
+<canvas id="c1"></canvas>
+</div>
+
+<div class="card">
+<h3>Gráfico JSON</h3>
+<button onclick="grafico2()">Cargar</button>
+<canvas id="c2"></canvas>
+</div>
+
+<div class="card">
+<h3>DNI</h3>
+<input id="dni"><button onclick="buscarDNI()">Buscar</button>
+<p id="rdni"></p>
+</div>
+
+<div class="card">
+<h3>RUC</h3>
+<input id="ruc"><button onclick="buscarRUC()">Buscar</button>
+<p id="rruc"></p>
+</div>
+
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
